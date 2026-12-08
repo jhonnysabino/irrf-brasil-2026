@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabela de IRRF no Brasil em 2026 — faixas e redutor (Lei 15.270)</title>
+<meta name="description" content="Tabela de IRRF mensal para 2026 com as faixas oficiais da Receita Federal e o redutor da Lei 15.270/2025. Até R$ 5.000/mês: imposto zero.">
+<style>
+:root{--bg:#000;--card:#171717;--line:#262626;--ink:#fff;--muted:#a3a3a3;--green:#22c55e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+h2{font-size:1.15rem;margin:36px 0 10px}
+p{color:var(--muted);margin:0 0 14px}
+strong{color:var(--ink)}
+.answer{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.answer p{margin:0;color:var(--ink)}
+a{color:var(--green)}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.94rem}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:hover td{background:#0d0d0d}
+.wrap{overflow-x:auto}
+.cta{display:inline-block;background:#fff;color:#000;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;margin:8px 8px 8px 0}
+.cta.alt{background:transparent;color:#fff;border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:.82rem;color:#737373}
+</style>
+</head>
+<body>
+<main>
+<h1>Tabela de IRRF no Brasil em 2026</h1>
+<p>Imposto de Renda Pessoa Física (IRRF) mensal para 2026, com as <strong>faixas oficiais da Receita Federal</strong> (a partir de janeiro/2026) e o <strong>redutor da Lei nº 15.270/2025</strong>, que zera o imposto para quem ganha até R$ 5.000/mês.</p>
+<div class="answer">
+<p><strong>Resposta curta:</strong> com base de cálculo de R$ 6.000,00, o IRRF é <strong>R$ 394,54</strong> (após o redutor de R$ 179,75). Para rendimentos tributáveis até R$ 5.000,00/mês, o imposto é <strong>zero</strong>.</p>
+</div>
+<h2>Faixas de incidência mensal</h2>
+<div class="wrap">
+<table>
+<thead><tr><th>Base de cálculo (R$)</th><th>Alíquota</th><th>Dedução (R$)</th></tr></thead>
+<tbody>
+<tr><td class="n">Até 2.428,80</td><td class="n">isento</td><td class="n">—</td></tr>
+<tr><td class="n">2.428,81 a 2.826,65</td><td class="n">7,5%</td><td class="n">182,16</td></tr>
+<tr><td class="n">2.826,66 a 3.751,05</td><td class="n">15%</td><td class="n">394,16</td></tr>
+<tr><td class="n">3.751,06 a 4.664,68</td><td class="n">22,5%</td><td class="n">675,49</td></tr>
+<tr><td class="n">Acima de 4.664,68</td><td class="n">27,5%</td><td class="n">908,73</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Redutor (Lei nº 15.270/2025)</h2>
+<div class="wrap">
+<table>
+<thead><tr><th>Rendimentos tributáveis</th><th>Redução do imposto</th></tr></thead>
+<tbody>
+<tr><td class="n">Até R$ 5.000,00</td><td class="n">Até R$ 312,89 (imposto zero)</td></tr>
+<tr><td class="n">R$ 5.000,01 a R$ 7.350,00</td><td class="n">R$ 978,62 − (0,133145 × rendimentos)</td></tr>
+<tr><td class="n">A partir de R$ 7.350,00</td><td class="n">R$ 0,00 (sem redutor)</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Exemplo (Receita Federal)</h2>
+<p>Se a base de cálculo for R$ 5.392,80 (ex.: rendimento de R$ 6.000,00 menos a dedução simplificada de R$ 607,20), o IRRF bruto é R$ 574,29; com o redutor de R$ 179,75, o valor a pagar é <strong>R$ 394,54</strong>.</p>
+<h2>Calcule o seu</h2>
+<p>A calculadora interativa usa as mesmas tabelas e permite trocar salário, dependentes e deduções. Descubra em segundos quanto você paga de IRRF.</p>
+<a class="cta" href="https://www.moedux.com/calculadoras/irpf?utm_source=github&utm_medium=pages&utm_campaign=irrf-2026">Calcular meu IRRF →</a>
+<a class="cta alt" href="https://www.moedux.com/previa-mar-vermelho?utm_source=github&utm_medium=pages&utm_campaign=irrf-2026">Ver prévia do Mar Vermelho →</a>
+<footer>Fonte: Receita Federal — Tabelas 2026. Lei nº 15.270/2025. Dados abertos: <a href="https://github.com/jhonnysabino/irrf-brasil-2026">github.com/jhonnysabino/irrf-brasil-2026</a>. Conteúdo educacional, não constitui recomendação financeira.</footer>
+</main>
+</body>
+</html>

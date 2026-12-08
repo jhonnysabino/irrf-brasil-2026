@@ -1,0 +1,4 @@
+rendimentos_tributaveis_de,rendimentos_tributaveis_ate,reducao_imposto
+0.00,5000.00,ate 312.89 (imposto devido zero)
+5000.01,7350.00,978.62 - (0.133145 x rendimentos)
+7350.01,999999999,0.00 (sem redutor)
